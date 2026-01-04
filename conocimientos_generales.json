@@ -1,0 +1,811 @@
+{
+  "area": "Conocimientos Generales",
+  "bloque": 2,
+  "preguntas": [
+  {
+    "id": 1,
+    "categoria": "Física",
+    "pregunta": "Un cuerpo se desplaza en línea recta recorriendo distancias iguales en intervalos de tiempo iguales. ¿Qué característica define este tipo de movimiento?",
+    "opciones": ["Aceleración constante", "Velocidad variable", "Velocidad constante", "Trayectoria circular"],
+    "respuesta_correcta": "Velocidad constante",
+    "sustento": "En el movimiento rectilíneo uniforme (MRU), la velocidad permanece constante en magnitud y dirección, lo que implica una aceleración nula."
+  },
+  {
+    "id": 2,
+    "categoria": "Física",
+    "pregunta": "¿Qué expresa correctamente el concepto de aceleración en la descripción del movimiento?",
+    "opciones": ["La distancia total recorrida", "La variación de la velocidad respecto al tiempo", "La rapidez máxima alcanzada", "El tiempo total de desplazamiento"],
+    "respuesta_correcta": "La variación de la velocidad respecto al tiempo",
+    "sustento": "La aceleración es una magnitud vectorial que mide cómo cambia la velocidad (magnitud o dirección) en un intervalo temporal determinado."
+  },
+  {
+    "id": 3,
+    "categoria": "Física",
+    "pregunta": "Un objeto cae verticalmente bajo la acción exclusiva de la gravedad (despreciando el aire). ¿Qué tipo de movimiento describe?",
+    "opciones": ["Movimiento uniforme", "Caída libre", "Movimiento parabólico", "Movimiento circular"],
+    "respuesta_correcta": "Caída libre",
+    "sustento": "La caída libre es un movimiento uniformemente acelerado donde la única aceleración actuante es la de la gravedad ($g \\approx 9.8 \\text{ m/s}^2$)."
+  },
+  {
+    "id": 4,
+    "categoria": "Física",
+    "pregunta": "Según la Primera Ley de Newton, ¿qué sucede con un cuerpo si la fuerza neta sobre él es cero?",
+    "opciones": ["Se detiene inmediatamente", "Aumenta su velocidad", "Mantiene su estado de reposo o movimiento uniforme", "Cambia de dirección"],
+    "respuesta_correcta": "Mantiene su estado de reposo o movimiento uniforme",
+    "sustento": "La ley de la inercia establece que un cuerpo permanece en su estado actual a menos que una fuerza externa no nula actúe sobre él."
+  },
+  {
+    "id": 5,
+    "categoria": "Física",
+    "pregunta": "¿Cuál es la relación fundamental expresada en la Segunda Ley de Newton?",
+    "opciones": ["Fuerza = Masa / Aceleración", "Fuerza = Masa × Aceleración", "Energía = Masa × Gravedad", "Trabajo = Fuerza × Distancia"],
+    "respuesta_correcta": "Fuerza = Masa × Aceleración",
+    "sustento": "La aceleración de un objeto es directamente proporcional a la fuerza neta e inversamente proporcional a su masa ($F = m \\cdot a$)."
+  },
+  {
+    "id": 6,
+    "categoria": "Física",
+    "pregunta": "En el contexto de la Tercera Ley de Newton, si un cuerpo ejerce una fuerza sobre otro, ¿qué recibe el primero?",
+    "opciones": ["Una fuerza de igual magnitud y sentido", "Una fuerza de mayor magnitud", "Una fuerza de igual magnitud y sentido opuesto", "Ninguna fuerza"],
+    "respuesta_correcta": "Una fuerza de igual magnitud y sentido opuesto",
+    "sustento": "Es el principio de acción y reacción: las fuerzas siempre ocurren en pares iguales y opuestos sobre cuerpos diferentes."
+  },
+  {
+    "id": 7,
+    "categoria": "Física",
+    "pregunta": "¿Cómo se define la energía cinética en mecánica clásica?",
+    "opciones": ["Energía almacenada por la altura", "Energía asociada al movimiento de un cuerpo", "Energía interna de las moléculas", "Energía debida a la deformación elástica"],
+    "respuesta_correcta": "Energía asociada al movimiento de un cuerpo",
+    "sustento": "La energía cinética depende de la masa y del cuadrado de la velocidad del objeto ($E_k = \\frac{1}{2}mv^2$)."
+  },
+  {
+    "id": 8,
+    "categoria": "Física",
+    "pregunta": "¿De qué depende principalmente la energía potencial gravitatoria de un objeto cerca de la superficie terrestre?",
+    "opciones": ["De su velocidad", "De su masa y altura", "De su temperatura", "De su forma geométrica"],
+    "respuesta_correcta": "De su masa y altura",
+    "sustento": "Se calcula como el producto de la masa, la gravedad y la altura respecto a un nivel de referencia ($E_p = mgh$)."
+  },
+  {
+    "id": 9,
+    "categoria": "Física",
+    "pregunta": "¿Qué establece el principio de conservación de la energía mecánica en un sistema sin fricción?",
+    "opciones": ["La energía total aumenta", "La energía se destruye con el tiempo", "La suma de energía cinética y potencial permanece constante", "La energía cinética siempre es cero"],
+    "respuesta_correcta": "La suma de energía cinética y potencial permanece constante",
+    "sustento": "En sistemas conservativos, la energía no se crea ni se destruye, solo se transforma entre sus diferentes formas mecánicas."
+  },
+  {
+    "id": 10,
+    "categoria": "Física",
+    "pregunta": "¿Cuál es la diferencia conceptual entre calor y temperatura?",
+    "opciones": ["Son lo mismo", "El calor es energía en tránsito y la temperatura es el estado térmico", "La temperatura es energía total y el calor es el promedio", "El calor se mide en grados y la temperatura en Joules"],
+    "respuesta_correcta": "El calor es energía en tránsito y la temperatura es el estado térmico",
+    "sustento": "El calor fluye debido a una diferencia de temperatura; la temperatura mide la energía cinética promedio de las partículas."
+  },
+  {
+    "id": 11,
+    "categoria": "Física",
+    "pregunta": "¿Qué indica el punto de ebullición de una sustancia?",
+    "opciones": ["La temperatura a la que pasa de sólido a líquido", "La presión máxima de un gas", "La temperatura a la que la fase líquida pasa a fase gaseosa", "El momento en que el hielo se derrite"],
+    "respuesta_correcta": "La temperatura a la que la fase líquida pasa a fase gaseosa",
+    "sustento": "Es el cambio de fase donde la presión de vapor del líquido iguala a la presión atmosférica circundante."
+  },
+  {
+    "id": 12,
+    "categoria": "Física",
+    "pregunta": "En electricidad, ¿qué define a la intensidad de corriente eléctrica?",
+    "opciones": ["La resistencia de un material", "El flujo de carga eléctrica por unidad de tiempo", "La fuerza de atracción entre imanes", "La energía potencial del circuito"],
+    "respuesta_correcta": "El flujo de carga eléctrica por unidad de tiempo",
+    "sustento": "Se mide en Amperios (A) y representa la cantidad de electrones que atraviesan una sección de conductor por segundo."
+  },
+  {
+    "id": 13,
+    "categoria": "Física",
+    "pregunta": "Según la Ley de Ohm, ¿cuál es la relación entre voltaje, corriente y resistencia?",
+    "opciones": ["V = I / R", "V = I × R", "I = V × R", "R = V × I"],
+    "respuesta_correcta": "V = I × R",
+    "sustento": "El voltaje en un conductor es directamente proporcional a la corriente que circula por él e inversamente a su resistencia."
+  },
+  {
+    "id": 14,
+    "categoria": "Física",
+    "pregunta": "¿Qué característica distingue a los materiales conductores de los aislantes?",
+    "opciones": ["Su color", "La facilidad para permitir el flujo de carga", "Su temperatura de fusión", "Su dureza"],
+    "respuesta_correcta": "La facilidad para permitir el flujo de carga",
+    "sustento": "Los conductores tienen electrones libres que se desplazan fácilmente, mientras que en los aislantes los electrones están fuertemente ligados."
+  },
+  {
+    "id": 15,
+    "categoria": "Física",
+    "pregunta": "¿Qué fenómeno describe el cambio de dirección de la luz al pasar de un medio a otro?",
+    "opciones": ["Reflexión", "Refracción", "Difracción", "Interferencia"],
+    "respuesta_correcta": "Refracción",
+    "sustento": "La refracción ocurre debido al cambio en la velocidad de propagación de la luz al cambiar de medio material."
+  },
+  {
+    "id": 16,
+    "categoria": "Física",
+    "pregunta": "En una onda sonora, ¿qué propiedad determina el tono (agudo o grave)?",
+    "opciones": ["La amplitud", "La frecuencia", "La velocidad", "El timbre"],
+    "respuesta_correcta": "La frecuencia",
+    "sustento": "Frecuencias altas producen sonidos agudos; frecuencias bajas producen sonidos graves."
+  },
+  {
+    "id": 17,
+    "categoria": "Física",
+    "pregunta": "¿Cómo se clasifican las ondas sonoras según el medio de propagación?",
+    "opciones": ["Electromagnéticas", "Mecánicas longitudinales", "Mecánicas transversales", "Ondas de radio"],
+    "respuesta_correcta": "Mecánicas longitudinales",
+    "sustento": "El sonido requiere un medio material para propagarse y las partículas vibran en la misma dirección que el desplazamiento de la onda."
+  },
+  {
+    "id": 18,
+    "categoria": "Física",
+    "pregunta": "En óptica, ¿qué tipo de espejo siempre forma imágenes virtuales, derechas y más pequeñas?",
+    "opciones": ["Plano", "Cóncavo", "Convexo", "Parabólico"],
+    "respuesta_correcta": "Convexo",
+    "sustento": "Los espejos convexos divergen los rayos de luz, creando imágenes que parecen estar detrás del espejo."
+  },
+  {
+    "id": 19,
+    "categoria": "Física",
+    "pregunta": "¿Qué magnitud física mide el trabajo realizado por unidad de tiempo?",
+    "opciones": ["Fuerza", "Energía", "Potencia", "Presión"],
+    "respuesta_correcta": "Potencia",
+    "sustento": "La potencia ($P = W / t$) mide la rapidez con la que se transfiere energía o se realiza un trabajo."
+  },
+  {
+    "id": 20,
+    "categoria": "Física",
+    "pregunta": "¿Qué establece el principio de Pascal respecto a los fluidos?",
+    "opciones": ["La presión disminuye con la velocidad", "La presión en un punto depende solo de la densidad", "La presión aplicada se transmite por igual en todas las direcciones", "Los fluidos no tienen peso"],
+    "respuesta_correcta": "La presión aplicada se transmite por igual en todas las direcciones",
+    "sustento": "Es la base de sistemas hidráulicos: una presión externa se distribuye uniformemente en todo el fluido encerrado."
+  },
+  {
+    "id": 21,
+    "categoria": "Matemática",
+    "pregunta": "En una tienda escolar, si el precio de un cuaderno está dado por la expresión 3x + 5, ¿qué representa el número 5?",
+    "opciones": ["La cantidad de cuadernos", "El costo fijo o término constante", "La pendiente de la recta", "El precio variable"],
+    "respuesta_correcta": "El costo fijo o término constante",
+    "sustento": "En álgebra, el término independiente representa un valor que no varía respecto a la variable x."
+  },
+  {
+    "id": 22,
+    "categoria": "Matemática",
+    "pregunta": "En la función lineal y = mx + b, ¿qué indica el valor de la pendiente (m) si es positiva?",
+    "opciones": ["La recta es horizontal", "La función disminuye al aumentar x", "La función aumenta al aumentar x", "La recta pasa por el origen"],
+    "respuesta_correcta": "La función aumenta al aumentar x",
+    "sustento": "Una pendiente positiva indica una relación directa entre las variables; a mayor x, mayor y."
+  },
+  {
+    "id": 23,
+    "categoria": "Matemática",
+    "pregunta": "¿Cuál es el resultado de elevar cualquier número distinto de cero a la potencia cero?",
+    "opciones": ["Cero", "El mismo número", "Uno", "Infinito"],
+    "respuesta_correcta": "Uno",
+    "sustento": "Por definición de las leyes de exponentes, $a^0 = 1$ para todo $a \\neq 0$."
+  },
+  {
+    "id": 24,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué caracteriza a una ecuación de segundo grado (cuadrática)?",
+    "opciones": ["Tiene tres incógnitas", "El mayor exponente de la variable es 2", "La gráfica es una línea recta", "No tiene solución real"],
+    "respuesta_correcta": "El mayor exponente de la variable es 2",
+    "sustento": "Su forma general es $ax^2 + bx + c = 0$ y su representación gráfica es una parábola."
+  },
+  {
+    "id": 25,
+    "categoria": "Matemática",
+    "pregunta": "En geometría, ¿cuánto suma el total de los ángulos internos de cualquier triángulo?",
+    "opciones": ["90°", "180°", "270°", "360°"],
+    "respuesta_correcta": "180°",
+    "sustento": "Es un teorema fundamental de la geometría euclidiana plana."
+  },
+  {
+    "id": 26,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué teorema permite calcular la hipotenusa de un triángulo rectángulo conociendo sus catetos?",
+    "opciones": ["Teorema de Thales", "Teorema de Pitágoras", "Teorema de Euclides", "Teorema del Seno"],
+    "respuesta_correcta": "Teorema de Pitágoras",
+    "sustento": "Establece que $a^2 + b^2 = c^2$, donde $c$ es la hipotenusa."
+  },
+  {
+    "id": 27,
+    "categoria": "Matemática",
+    "pregunta": "¿Cómo se define un número racional?",
+    "opciones": ["Un número que no termina", "Un número que puede expresarse como el cociente de dos enteros", "Un número con raíz cuadrada negativa", "Un número que solo tiene decimales"],
+    "respuesta_correcta": "Un número que puede expresarse como el cociente de dos enteros",
+    "sustento": "Los racionales ($\\mathbb{Q}$) incluyen enteros y fracciones donde el denominador no es cero."
+  },
+  {
+    "id": 28,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué representa la moda en un conjunto de datos estadísticos?",
+    "opciones": ["El promedio de los valores", "El valor central al ordenar los datos", "El valor que ocurre con mayor frecuencia", "La diferencia entre el máximo y el mínimo"],
+    "respuesta_correcta": "El valor que ocurre con mayor frecuencia",
+    "sustento": "Es la medida de tendencia central que identifica el dato más repetido."
+  },
+  {
+    "id": 29,
+    "categoria": "Matemática",
+    "pregunta": "En un sistema de coordenadas cartesianas, ¿qué nombre recibe el eje horizontal?",
+    "opciones": ["Eje de las ordenadas", "Eje de las abscisas", "Origen", "Vector"],
+    "respuesta_correcta": "Eje de las abscisas",
+    "sustento": "El eje horizontal se identifica tradicionalmente como el eje X."
+  },
+  {
+    "id": 30,
+    "categoria": "Matemática",
+    "pregunta": "¿Cuál es la probabilidad de obtener 'cara' al lanzar una moneda equilibrada?",
+    "opciones": ["1/4", "1/2", "1", "0"],
+    "respuesta_correcta": "1/2",
+    "sustento": "Hay un caso favorable sobre dos casos posibles (cara o cruz)."
+  },
+  {
+    "id": 31,
+    "categoria": "Matemática",
+    "pregunta": "En álgebra, ¿qué es un binomio?",
+    "opciones": ["Una expresión con un solo término", "Una expresión con tres términos", "Una expresión algebraica de dos términos unidos por suma o resta", "Una igualdad numérica"],
+    "respuesta_correcta": "Una expresión algebraica de dos términos unidos por suma o resta",
+    "sustento": "Ejemplos comunes son $x+y$ o $a^2-b^2$."
+  },
+  {
+    "id": 32,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué indica el perímetro de una figura geométrica?",
+    "opciones": ["El espacio interior", "La suma de las longitudes de sus lados", "El volumen que ocupa", "La medida de sus ángulos"],
+    "respuesta_correcta": "La suma de las longitudes de sus lados",
+    "sustento": "Es la medida del contorno de una figura cerrada."
+  },
+  {
+    "id": 33,
+    "categoria": "Matemática",
+    "pregunta": "Si un número se multiplica por su recíproco (inverso multiplicativo), ¿cuál es el resultado?",
+    "opciones": ["Cero", "El mismo número", "Uno", "Negativo"],
+    "respuesta_correcta": "Uno",
+    "sustento": "Por ejemplo, $5 \\times (1/5) = 1$."
+  },
+  {
+    "id": 34,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué es una magnitud inversamente proporcional?",
+    "opciones": ["Si una aumenta, la otra también aumenta", "Si una aumenta, la otra disminuye en la misma proporción", "No tienen relación", "Son magnitudes constantes"],
+    "respuesta_correcta": "Si una aumenta, la otra disminuye en la misma proporción",
+    "sustento": "Su producto permanece constante ($x \\cdot y = k$)."
+  },
+  {
+    "id": 35,
+    "categoria": "Matemática",
+    "pregunta": "¿Cuál es la fórmula para calcular el área de un círculo?",
+    "opciones": ["Base × Altura", "$\\pi \\times \\text{radio}^2$", "$2 \\times \\pi \\times \\text{radio}$", "Lado × Lado"],
+    "respuesta_correcta": "$\\pi \\times \\text{radio}^2$",
+    "sustento": "El área depende del cuadrado del radio multiplicado por la constante pi."
+  },
+  {
+    "id": 36,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué representa el 'rango' en un conjunto de datos?",
+    "opciones": ["La suma de todos los datos", "La diferencia entre el valor máximo y el mínimo", "El dato más pequeño", "La desviación estándar"],
+    "respuesta_correcta": "La diferencia entre el valor máximo y el mínimo",
+    "sustento": "Indica la dispersión total de los datos en una muestra."
+  },
+  {
+    "id": 37,
+    "categoria": "Matemática",
+    "pregunta": "¿Cómo se llama el polígono de cinco lados?",
+    "opciones": ["Hexágono", "Octágono", "Pentágono", "Cuadrilátero"],
+    "respuesta_correcta": "Pentágono",
+    "sustento": "Los polígonos se nombran según su número de lados (penta = cinco)."
+  },
+  {
+    "id": 38,
+    "categoria": "Matemática",
+    "pregunta": "En una potencia, ¿qué indica el exponente?",
+    "opciones": ["Cuántas veces se suma la base", "Cuántas veces se multiplica la base por sí misma", "El valor de la raíz cuadrada", "La división de la base"],
+    "respuesta_correcta": "Cuántas veces se multiplica la base por sí misma",
+    "sustento": "Es una forma abreviada de multiplicación repetida."
+  },
+  {
+    "id": 39,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué es una identidad matemática?",
+    "opciones": ["Una ecuación sin solución", "Una igualdad que es verdadera para cualquier valor de las variables", "Una operación con números primos", "Un error de cálculo"],
+    "respuesta_correcta": "Una igualdad que es verdadera para cualquier valor de las variables",
+    "sustento": "Ejemplo: $(a+b)^2 = a^2 + 2ab + b^2$."
+  },
+  {
+    "id": 40,
+    "categoria": "Matemática",
+    "pregunta": "¿Qué concepto matemático describe un crecimiento sin límite?",
+    "opciones": ["Cero", "Variable", "Infinito", "Logaritmo"],
+    "respuesta_correcta": "Infinito",
+    "sustento": "El infinito no es un número real, sino una idea que representa algo que no tiene fin o término."
+  },
+  {
+    "id": 41,
+    "categoria": "Química",
+    "pregunta": "¿Dónde se concentra casi la totalidad de la masa de un átomo?",
+    "opciones": ["En los electrones", "En la corteza", "En el núcleo", "En los niveles de energía"],
+    "respuesta_correcta": "En el núcleo",
+    "sustento": "El núcleo contiene protones y neutrones, que son mucho más pesados que los electrones."
+  },
+  {
+    "id": 42,
+    "categoria": "Química",
+    "pregunta": "¿Qué partícula subatómica tiene carga eléctrica negativa?",
+    "opciones": ["Protón", "Neutrón", "Electrón", "Positón"],
+    "respuesta_correcta": "Electrón",
+    "sustento": "Los electrones orbitan el núcleo y tienen una carga de $-1$."
+  },
+  {
+    "id": 43,
+    "categoria": "Química",
+    "pregunta": "¿Qué determina la identidad de un elemento químico (Número Atómico)?",
+    "opciones": ["El número de neutrones", "El número de protones", "La suma de protones y electrones", "El color del elemento"],
+    "respuesta_correcta": "El número de protones",
+    "sustento": "El número atómico ($Z$) es único para cada elemento y corresponde a la cantidad de protones en su núcleo."
+  },
+  {
+    "id": 44,
+    "categoria": "Química",
+    "pregunta": "¿Cómo se denominan los átomos de un mismo elemento con diferente número de neutrones?",
+    "opciones": ["Iones", "Isótopos", "Moléculas", "Isómeros"],
+    "respuesta_correcta": "Isótopos",
+    "sustento": "Tienen igual número atómico pero diferente número másico debido a los neutrones."
+  },
+  {
+    "id": 45,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es la característica principal de un enlace iónico?",
+    "opciones": ["Compartición de electrones", "Transferencia de electrones de un átomo a otro", "Atracción entre gases nobles", "Fuerzas metálicas"],
+    "respuesta_correcta": "Transferencia de electrones de un átomo a otro",
+    "sustento": "Ocurre generalmente entre metales y no metales, creando iones con cargas opuestas."
+  },
+  {
+    "id": 46,
+    "categoria": "Química",
+    "pregunta": "¿Qué sucede en un enlace covalente?",
+    "opciones": ["Se pierden electrones", "Se ganan electrones", "Los átomos comparten uno o más pares de electrones", "Los átomos se repelen"],
+    "respuesta_correcta": "Los átomos comparten uno o más pares de electrones",
+    "sustento": "Este enlace es típico entre elementos no metálicos para alcanzar estabilidad."
+  },
+  {
+    "id": 47,
+    "categoria": "Química",
+    "pregunta": "¿Qué escala se utiliza para medir la acidez o basicidad de una solución?",
+    "opciones": ["Escala Kelvin", "Escala de Richter", "Escala de pH", "Escala de Mohs"],
+    "respuesta_correcta": "Escala de pH",
+    "sustento": "Va de 0 a 14, donde 7 es neutro, menos de 7 es ácido y más de 7 es básico."
+  },
+  {
+    "id": 48,
+    "categoria": "Química",
+    "pregunta": "¿Cómo se llama el proceso en el que un sólido pasa directamente a gas sin pasar por líquido?",
+    "opciones": ["Evaporación", "Sublimación", "Condensación", "Fusión"],
+    "respuesta_correcta": "Sublimación",
+    "sustento": "Ejemplos comunes son el hielo seco o la naftalina."
+  },
+  {
+    "id": 49,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es el elemento más abundante en el universo?",
+    "opciones": ["Oxígeno", "Helio", "Hidrógeno", "Carbono"],
+    "respuesta_correcta": "Hidrógeno",
+    "sustento": "Constituye aproximadamente el 75% de la masa elemental del universo."
+  },
+  {
+    "id": 50,
+    "categoria": "Química",
+    "pregunta": "¿Qué indica la Ley de Conservación de la Masa de Lavoisier?",
+    "opciones": ["La masa aumenta en una reacción", "La masa se pierde al quemar algo", "La masa no se crea ni se destruye, solo se transforma", "La masa depende del volumen"],
+    "respuesta_correcta": "La masa no se crea ni se destruye, solo se transforma",
+    "sustento": "En una reacción química, la masa total de los reactivos es igual a la masa total de los productos."
+  },
+  {
+    "id": 51,
+    "categoria": "Química",
+    "pregunta": "¿Qué nombre recibe la fila horizontal en la Tabla Periódica de los elementos?",
+    "opciones": ["Grupo", "Familia", "Periodo", "Serie"],
+    "respuesta_correcta": "Periodo",
+    "sustento": "Los periodos indican el nivel de energía más externo que ocupan los electrones de los átomos de dichos elementos."
+  },
+  {
+    "id": 52,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es el gas noble más ligero y el segundo elemento más abundante del universo?",
+    "opciones": ["Argón", "Neón", "Helio", "Radón"],
+    "respuesta_correcta": "Helio",
+    "sustento": "El helio es un gas inerte que se encuentra en grandes cantidades en las estrellas debido a la fusión nuclear."
+  },
+  {
+    "id": 53,
+    "categoria": "Química",
+    "pregunta": "¿Qué tipo de mezcla es aquella en la que sus componentes no se pueden distinguir a simple vista?",
+    "opciones": ["Heterogénea", "Homogénea", "Coloide", "Suspensión"],
+    "respuesta_correcta": "Homogénea",
+    "sustento": "En las mezclas homogéneas o soluciones, la composición es uniforme en toda la muestra."
+  },
+  {
+    "id": 54,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es la unidad de medida de la cantidad de sustancia en el Sistema Internacional?",
+    "opciones": ["Gramo", "Mol", "Litro", "Pascal"],
+    "respuesta_correcta": "Mol",
+    "sustento": "Un mol contiene exactamente $6.022 \times 10^{23}$ entidades elementales (Número de Avogadro)."
+  },
+  {
+    "id": 55,
+    "categoria": "Química",
+    "pregunta": "¿Qué partícula del átomo participa directamente en la formación de enlaces químicos?",
+    "opciones": ["Protón", "Neutrón", "Electrón de valencia", "Núcleo"],
+    "respuesta_correcta": "Electrón de valencia",
+    "sustento": "Los electrones de valencia son los que se encuentran en el último nivel de energía y se comparten o transfieren."
+  },
+  {
+    "id": 56,
+    "categoria": "Química",
+    "pregunta": "¿Cómo se define una reacción exotérmica?",
+    "opciones": ["Absorbe calor del entorno", "Libera energía en forma de calor", "No produce cambios de temperatura", "Requiere luz solar"],
+    "respuesta_correcta": "Libera energía en forma de calor",
+    "sustento": "En estas reacciones, la energía de los productos es menor que la de los reactivos, liberando el exceso al medio."
+  },
+  {
+    "id": 57,
+    "categoria": "Química",
+    "pregunta": "¿Qué elemento es la base fundamental de la química orgánica?",
+    "opciones": ["Nitrógeno", "Oxígeno", "Carbono", "Hierro"],
+    "respuesta_correcta": "Carbono",
+    "sustento": "El carbono tiene la capacidad de formar cadenas largas y estables (concatenación) debido a su tetravalencia."
+  },
+  {
+    "id": 58,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es el estado de la materia que tiene forma y volumen definidos?",
+    "opciones": ["Líquido", "Gaseoso", "Sólido", "Plasma"],
+    "respuesta_correcta": "Sólido",
+    "sustento": "En el estado sólido, las fuerzas de atracción intermoleculares son lo suficientemente fuertes para mantener las partículas en posiciones fijas."
+  },
+  {
+    "id": 59,
+    "categoria": "Química",
+    "pregunta": "¿Qué ocurre en un proceso de oxidación desde el punto de vista electrónico?",
+    "opciones": ["Ganancia de electrones", "Pérdida de electrones", "Intercambio de neutrones", "Aumento de protones"],
+    "respuesta_correcta": "Pérdida de electrones",
+    "sustento": "La oxidación implica que un átomo aumenta su estado de oxidación al ceder electrones."
+  },
+  {
+    "id": 60,
+    "categoria": "Química",
+    "pregunta": "¿Cuál es el componente principal del aire que respiramos (aprox. 78%)?",
+    "opciones": ["Oxígeno", "Dióxido de carbono", "Nitrógeno", "Argón"],
+    "respuesta_correcta": "Nitrógeno",
+    "sustento": "Aunque el oxígeno es vital, el nitrógeno gaseoso ($N_2$) es el gas más prevalente en la atmósfera terrestre."
+  },
+  {
+    "id": 61,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué fenómeno geológico explica la formación de la Cordillera de los Andes?",
+    "opciones": ["Erosión eólica", "Subducción de placas tectónicas", "Glaciación cuaternaria", "Sedimentación marina"],
+    "respuesta_correcta": "Subducción de placas tectónicas",
+    "sustento": "La placa de Nazca se hunde bajo la placa Sudamericana, elevando la corteza y generando actividad volcánica."
+  },
+  {
+    "id": 62,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es el lago navegable más alto del mundo, compartido por Bolivia y Perú?",
+    "opciones": ["Lago Poopó", "Lago Titicaca", "Lago Baikal", "Lago Victoria"],
+    "respuesta_correcta": "Lago Titicaca",
+    "sustento": "Ubicado a 3,812 msnm, es una reserva hídrica fundamental para la región andina."
+  },
+  {
+    "id": 63,
+    "categoria": "Geografía",
+    "pregunta": "¿Cómo se denomina a la capa de gases que rodea la Tierra?",
+    "opciones": ["Hidrósfera", "Litósfera", "Atmósfera", "Biósfera"],
+    "respuesta_correcta": "Atmósfera",
+    "sustento": "Protege la vida absorbiendo radiación ultravioleta y regulando la temperatura global."
+  },
+  {
+    "id": 64,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es la línea imaginaria que divide a la Tierra en los hemisferios Norte y Sur?",
+    "opciones": ["Meridiano de Greenwich", "Trópico de Cáncer", "Línea del Ecuador", "Círculo Polar Ártico"],
+    "respuesta_correcta": "Línea del Ecuador",
+    "sustento": "Es el círculo máximo perpendicular al eje de rotación de la Tierra (latitud 0°)."
+  },
+  {
+    "id": 65,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué desierto boliviano es considerado el depósito de litio más grande del mundo?",
+    "opciones": ["Salar de Coipasa", "Salar de Uyuni", "Desierto de Atacama", "Desierto de Siloli"],
+    "respuesta_correcta": "Salar de Uyuni",
+    "sustento": "Con más de 10,000 $km^2$, es el mayor desierto de sal continuo y alto del planeta."
+  },
+  {
+    "id": 66,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es el río más largo y caudaloso del mundo?",
+    "opciones": ["Nilo", "Misisipi", "Amazonas", "Yangtsé"],
+    "respuesta_correcta": "Amazonas",
+    "sustento": "Su cuenca abarca gran parte de Sudamérica y aporta la mayor cantidad de agua dulce al océano Atlántico."
+  },
+  {
+    "id": 67,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué sector de la economía se encarga de la extracción de recursos naturales (minería, agricultura)?",
+    "opciones": ["Sector primario", "Sector secundario", "Sector terciario", "Sector cuaternario"],
+    "respuesta_correcta": "Sector primario",
+    "sustento": "Este sector obtiene materias primas directamente de la naturaleza sin procesos de transformación industrial."
+  },
+  {
+    "id": 68,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es el continente más extenso y poblado de la Tierra?",
+    "opciones": ["América", "África", "Asia", "Europa"],
+    "respuesta_correcta": "Asia",
+    "sustento": "Asia concentra más del 60% de la población mundial y posee la mayor superficie terrestre."
+  },
+  {
+    "id": 69,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué nombre recibe el estudio de la población mediante estadísticas de natalidad y mortalidad?",
+    "opciones": ["Geología", "Demografía", "Antropología", "Cartografía"],
+    "respuesta_correcta": "Demografía",
+    "sustento": "La demografía analiza la estructura, evolución y características de las poblaciones humanas."
+  },
+  {
+    "id": 70,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+    "opciones": ["K2", "Aconcagua", "Monte Everest", "Sajama"],
+    "respuesta_correcta": "Monte Everest",
+    "sustento": "Situado en la cordillera del Himalaya, alcanza los 8,848 metros de altura."
+  },
+  {
+    "id": 71,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué país no tiene salida soberana al mar en Sudamérica además de Bolivia?",
+    "opciones": ["Uruguay", "Paraguay", "Ecuador", "Surinam"],
+    "respuesta_correcta": "Paraguay",
+    "sustento": "Bolivia y Paraguay son los únicos dos países mediterráneos del subcontinente sudamericano."
+  },
+  {
+    "id": 72,
+    "categoria": "Geografía",
+    "pregunta": "¿Cómo se llama la zona de Bolivia caracterizada por ser una llanura de baja altitud y clima tropical?",
+    "opciones": ["Altiplano", "Valles", "Oriente (Llanos)", "Yungas"],
+    "respuesta_correcta": "Oriente (Llanos)",
+    "sustento": "Abarca departamentos como Santa Cruz, Beni y Pando, con ecosistemas de selva y sabana."
+  },
+  {
+    "id": 73,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué instrumento se utiliza para representar la superficie curva de la Tierra en un plano?",
+    "opciones": ["Globo terráqueo", "Mapa", "Brújula", "GPS"],
+    "respuesta_correcta": "Mapa",
+    "sustento": "La cartografía utiliza proyecciones para trasladar la información de una esfera a una superficie plana."
+  },
+  {
+    "id": 74,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es el océano más grande del planeta?",
+    "opciones": ["Atlántico", "Índico", "Pacífico", "Ártico"],
+    "respuesta_correcta": "Pacífico",
+    "sustento": "Cubre aproximadamente un tercio de la superficie terrestre, superando la masa de todos los continentes juntos."
+  },
+  {
+    "id": 75,
+    "categoria": "Geografía",
+    "pregunta": "¿En qué departamento de Bolivia se encuentra el Cerro Rico de Potosí?",
+    "opciones": ["Oruro", "Chuquisaca", "Potosí", "La Paz"],
+    "respuesta_correcta": "Potosí",
+    "sustento": "Históricamente fue la fuente de plata más importante del mundo durante la colonia española."
+  },
+  {
+    "id": 76,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué fenómeno climático cíclico calienta las aguas del Pacífico y altera las lluvias a nivel global?",
+    "opciones": ["La Niña", "El Niño", "Efecto Invernadero", "Monzón"],
+    "respuesta_correcta": "El Niño",
+    "sustento": "Es un evento de variabilidad climática que afecta principalmente las costas de Sudamérica."
+  },
+  {
+    "id": 77,
+    "categoria": "Geografía",
+    "pregunta": "¿Cuál es la capital constitucional de Bolivia?",
+    "opciones": ["La Paz", "Cochabamba", "Sucre", "Santa Cruz"],
+    "respuesta_correcta": "Sucre",
+    "sustento": "Sucre es la capital constitucional, mientras que La Paz es la sede de los órganos Ejecutivo y Legislativo."
+  },
+  {
+    "id": 78,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué tipo de energía se obtiene del calor interno de la Tierra?",
+    "opciones": ["Eólica", "Geotérmica", "Hidráulica", "Solar"],
+    "respuesta_correcta": "Geotérmica",
+    "sustento": "Se aprovecha el vapor o agua caliente de zonas volcánicas o fallas geológicas para generar electricidad."
+  },
+  {
+    "id": 79,
+    "categoria": "Geografía",
+    "pregunta": "¿Cómo se llama el estrecho que separa América de Asia?",
+    "opciones": ["Estrecho de Magallanes", "Estrecho de Gibraltar", "Estrecho de Bering", "Canal de Panamá"],
+    "respuesta_correcta": "Estrecho de Bering",
+    "sustento": "Es el punto de mayor proximidad entre los continentes americano y asiático."
+  },
+  {
+    "id": 80,
+    "categoria": "Geografía",
+    "pregunta": "¿Qué recurso natural renovable es fundamental para la producción de energía hidroeléctrica?",
+    "opciones": ["Viento", "Agua", "Petróleo", "Uranio"],
+    "respuesta_correcta": "Agua",
+    "sustento": "Se utiliza la energía cinética de los ríos para mover turbinas y generar corriente eléctrica."
+  },
+  {
+    "id": 81,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué autor boliviano escribió la emblemática novela 'Felipe Delgado'?",
+    "opciones": ["Alcides Arguedas", "Jaime Saenz", "Franz Tamayo", "Adela Zamudio"],
+    "respuesta_correcta": "Jaime Saenz",
+    "sustento": "Es una obra cumbre que retrata la bohemia paceña y la exploración existencial del personaje central."
+  },
+  {
+    "id": 82,
+    "categoria": "Literatura",
+    "pregunta": "¿Cuál es la obra más influyente de Alcides Arguedas, que analiza la realidad social de Bolivia a inicios del siglo XX?",
+    "opciones": ["Raza de Bronce", "Sangre de Mestizos", "Juan de la Rosa", "La Chaskañawi"],
+    "respuesta_correcta": "Raza de Bronce",
+    "sustento": "Novela fundacional de la corriente indigenista que denuncia la opresión al campesino indígena."
+  },
+  {
+    "id": 83,
+    "categoria": "Literatura",
+    "pregunta": "¿Quién es considerada la máxima exponente de la literatura feminista y pionera en la lucha por los derechos de la mujer en Bolivia?",
+    "opciones": ["Yolanda Bedregal", "Adela Zamudio", "Matilde Casazola", "Giovanna Rivero"],
+    "respuesta_correcta": "Adela Zamudio",
+    "sustento": "Su poema 'Nacer hombre' es un símbolo de la crítica a la desigualdad de género de su época."
+  },
+  {
+    "id": 84,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué novela histórica de Nataniel Aguirre es considerada una de las mejores de la literatura nacional?",
+    "opciones": ["Aluvión de fuego", "Juan de la Rosa", "Los fundadores del alba", "Manchay Puyut"],
+    "respuesta_correcta": "Juan de la Rosa",
+    "sustento": "Relata la lucha por la independencia en Cochabamba desde la perspectiva de un niño."
+  },
+  {
+    "id": 85,
+    "categoria": "Literatura",
+    "pregunta": "¿Quién escribió el ensayo 'La creación de la pedagogía nacional'?",
+    "opciones": ["Franz Tamayo", "Augusto Céspedes", "Gabriel René Moreno", "René Zavaleta Mercado"],
+    "respuesta_correcta": "Franz Tamayo",
+    "sustento": "En esta obra, Tamayo propone una educación basada en la revalorización de la identidad indígena."
+  },
+  {
+    "id": 86,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué autor es reconocido por su libro de cuentos 'Sangre de Mestizos', ambientado en la Guerra del Chaco?",
+    "opciones": ["Oscar Cerruto", "Augusto Céspedes", "Jesús Lara", "Marcelo Quiroga Santa Cruz"],
+    "respuesta_correcta": "Augusto Céspedes",
+    "sustento": "Es la obra fundamental de la narrativa de la Guerra del Chaco, retratando la crudeza del conflicto."
+  },
+  {
+    "id": 87,
+    "categoria": "Literatura",
+    "pregunta": "¿Cómo se llama la obra poética más famosa de Yolanda Bedregal, conocida como 'Yolanda de Bolivia'?",
+    "opciones": ["Nadnad", "Almadía", "Bajo el oscuro sol", "Naufragio"],
+    "respuesta_correcta": "Almadía",
+    "sustento": "Su obra destaca por una lírica sensible y profunda que le valió el reconocimiento nacional."
+  },
+  {
+    "id": 88,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué autor escribió la novela 'Los deshabitados'?",
+    "opciones": ["Marcelo Quiroga Santa Cruz", "Edmundo Paz Soldán", "Ricardo Jaimes Freyre", "Gaby Vallejo"],
+    "respuesta_correcta": "Marcelo Quiroga Santa Cruz",
+    "sustento": "Novela de corte existencialista que marcó un hito en la narrativa boliviana contemporánea."
+  },
+  {
+    "id": 89,
+    "categoria": "Literatura",
+    "pregunta": "¿A qué movimiento literario perteneció Ricardo Jaimes Freyre junto a Rubén Darío?",
+    "opciones": ["Realismo", "Modernismo", "Romanticismo", "Vanguardismo"],
+    "respuesta_correcta": "Modernismo",
+    "sustento": "Fue cofundador de la 'Revista de América' y pieza clave del modernismo hispanoamericano."
+  },
+  {
+    "id": 90,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué temática predomina en la novela 'La Chaskañawi' de Carlos Medinaceli?",
+    "opciones": ["La guerra", "El conflicto entre el mundo rural y urbano (cholaje)", "La ciencia ficción", "La historia colonial"],
+    "respuesta_correcta": "El conflicto entre el mundo rural y urbano (cholaje)",
+    "sustento": "Explora la identidad mestiza y las tensiones sociales en los pueblos de los valles bolivianos."
+  },
+  {
+    "id": 91,
+    "categoria": "Literatura",
+    "pregunta": "¿Quién escribió 'Surumi' y 'Yanakuna', obras enfocadas en la problemática indígena?",
+    "opciones": ["Jesús Lara", "Oscar Alfaro", "Renato Prada Oropeza", "Víctor Montoya"],
+    "respuesta_correcta": "Jesús Lara",
+    "sustento": "Sus obras reflejan la lucha social y las costumbres del campesinado quechua."
+  },
+  {
+    "id": 92,
+    "categoria": "Literatura",
+    "pregunta": "¿Cuál es el título de la novela de Oscar Cerruto que trata sobre la Guerra del Chaco?",
+    "opciones": ["Aluvión de fuego", "Prisionero de guerra", "Laguna H.3", "Repete"],
+    "respuesta_correcta": "Aluvión de fuego",
+    "sustento": "Es considerada una de las mejores novelas políticas y sociales de Bolivia."
+  },
+  {
+    "id": 93,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué autor es conocido como 'El poeta de los niños' en Bolivia?",
+    "opciones": ["Oscar Alfaro", "Jaime Saenz", "Franz Tamayo", "Antonio Paredes Candia"],
+    "respuesta_correcta": "Oscar Alfaro",
+    "sustento": "Su poesía destaca por su ternura y compromiso social, dirigida principalmente a la infancia."
+  },
+  {
+    "id": 94,
+    "categoria": "Literatura",
+    "pregunta": "¿Quién es el autor de 'El Aparapita', personaje emblemático de la ciudad de La Paz?",
+    "opciones": ["Jaime Saenz", "Víctor Hugo Viscarra", "Rigoberto Paredes", "Arturo Borda"],
+    "respuesta_correcta": "Jaime Saenz",
+    "sustento": "Saenz inmortalizó al cargador paceño (aparapita) como una figura mística y filosófica."
+  },
+  {
+    "id": 95,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué obra de Gabriel René Moreno es fundamental para la historiografía y bibliografía boliviana?",
+    "opciones": ["Últimos días coloniales en el Alto Perú", "La dictadura de Melgarejo", "Anales de la Inquisición", "Biblioteca Boliviana"],
+    "respuesta_correcta": "Últimos días coloniales en el Alto Perú",
+    "sustento": "Es un estudio crítico y documentado sobre los años previos a la independencia."
+  },
+  {
+    "id": 96,
+    "categoria": "Literatura",
+    "pregunta": "¿Quién escribió 'Borracho estaba pero me acuerdo', obra de la literatura marginal paceña?",
+    "opciones": ["Víctor Hugo Viscarra", "Humberto Quino", "Manuel Vargas", "Alison Spedding"],
+    "respuesta_correcta": "Víctor Hugo Viscarra",
+    "sustento": "Relato autobiográfico sobre la vida en las calles, los bares y la marginalidad de La Paz."
+  },
+  {
+    "id": 97,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué autor contemporáneo boliviano es reconocido internacionalmente por obras como 'Río Fugitivo'?",
+    "opciones": ["Edmundo Paz Soldán", "Liliana Colanzi", "Rodrigo Hasbún", "Maximiliano Barrientos"],
+    "respuesta_correcta": "Edmundo Paz Soldán",
+    "sustento": "Representante de la generación 'McOndo', su obra explora la tecnología y la política."
+  },
+  {
+    "id": 98,
+    "categoria": "Literatura",
+    "pregunta": "¿Cuál es la principal característica del Realismo Social en la literatura boliviana?",
+    "opciones": ["Uso de fantasía y magia", "Denuncia de injusticias y condiciones de vida de sectores oprimidos", "Enfoque solo en el amor romántico", "Escritura en verso libre sin rima"],
+    "respuesta_correcta": "Denuncia de injusticias y condiciones de vida de sectores oprimidos",
+    "sustento": "Este movimiento buscaba visibilizar la realidad cruda de mineros y campesinos."
+  },
+  {
+    "id": 99,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué escritora boliviana destaca en el género de terror y ciencia ficción contemporánea con 'Nuestro mundo muerto'?",
+    "opciones": ["Liliana Colanzi", "Magela Baudoin", "Paola Senseve", "Gaby Vallejo"],
+    "respuesta_correcta": "Liliana Colanzi",
+    "sustento": "Su obra ha sido premiada y traducida a varios idiomas por su frescura y estilo único."
+  },
+  {
+    "id": 100,
+    "categoria": "Literatura",
+    "pregunta": "¿Qué autor es conocido por sus investigaciones sobre el folclore y las tradiciones de Bolivia?",
+    "opciones": ["Antonio Paredes Candia", "Rigoberto Paredes", "Felipe Mansilla", "Carlos Mesa"],
+    "respuesta_correcta": "Antonio Paredes Candia",
+    "sustento": "Dedicó su vida a recopilar cuentos, leyendas y costumbres populares de todo el país."
+  }
+
+
+
+
+    ]
+    }
+
